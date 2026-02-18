@@ -114,14 +114,6 @@ units = {
 		start_manpower_factor = 1
 	}
 	division = {
-		name = "Trenton Police"
-		location = 8957
-		division_template = "Militarized Police"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.9
-		start_manpower_factor = 1
-	}
-	division = {
 		name = "Dover Police"
 		location = 6225
 		division_template = "Militarized Police"
@@ -309,22 +301,7 @@ units = {
 		start_manpower_factor = 0.9
 	}
 	# New Jersey National Guard #
-	division = {
-		name = "44th 'Jersey Blues' Infantry Brigade Combat Team"
-		location = 9144
-		division_template = "National Guard"
-		start_experience_factor = 0.2
-		start_equipment_factor = 1
-		start_manpower_factor = 0.9
-	}
-	division = {
-		name = "42nd Regional Support Group"
-		location = 9010
-		division_template = "National Guard"
-		start_experience_factor = 0.2
-		start_equipment_factor = 1
-		start_manpower_factor = 0.9
-	}
+
 	
 	# Volunteer Militias #
 	division = {

@@ -5,9 +5,9 @@ state={
 		1070 1768 8957
 	}
 	history={
-		owner = FRA
+		owner = PGN
 		add_core_of = FRA
-		#add_core_of = RNJ
+		add_core_of = PGN
 		
 		buildings={
 			infrastructure = 5

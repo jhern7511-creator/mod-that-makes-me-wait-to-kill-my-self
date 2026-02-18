@@ -1,4 +1,8 @@
-1_english:
-MFC: "The Christie Commonwealth"
-MFC_DEF: "Christie Commonwealth"
-MFC_ADJ: "Christie Commonwealth"
+﻿l_english:
+TCC: "The Christie Commonwealth"
+TCC_DEF: "Christie Commonwealth"
+TCC_ADJ: "Christie Commonwealth"
+TCC_republican: "The Christie Commonwealth"
+TCC_DEF_republican: "Christie Commonwealth"
+TCC_ADJ_republican: "Christie Commonwealth"
+TCC_Chris_Christie: "Chris Christie"

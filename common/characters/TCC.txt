@@ -1,6 +1,4 @@
 characters={
-
-	### Country Leaders ###
 	TCC_Chris_Christie = {
 		name = TCC_Chris_Christie
 		portraits = {
@@ -8,10 +6,13 @@ characters={
 				large = "gfx/leaders/TCC/Chris.dds"
 			}
 		}
+
 		country_leader = {
-			traits = { fourty_six }
 			ideology = Authoritative_Democracy
+			traits = { dictator }
 			expire = "2060.1.1.1"
+			id = -1
 			
 		}
 	}
+}
